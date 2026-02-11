@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Novela</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#111111">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+<main>
+
+<header>
+    <button id="temaBtn">🌙 Cambiar tema</button>
+
+    <h1 id="tituloCapitulo"></h1>
+    <select id="selectorCapitulos"></select>
+</header>
+
+<!-- NOVELA -->
+<div id="novela">
+
+    <section class="capitulo" data-id="1" data-titulo="Capítulo 1 – el jadin">
+        <p>un bosque estraño</p>
+        <p>Todo se ve oscuro y al mismo      tiempo me duele mucho la cabeza es como si me hubiera caído de un   lugar muy alto 
+De cabeza cuando alfin logro deventar me y abro los ojos veo que estoy en un bosque muy denso y veo algunas armaduras o son personas parecen que están muertas este lugar párese que sucedió una gran batalla y de repente siento un gran escalofrío recorrer todo mi cuerpo el pelo se me erisa y tengo el corazón azederado 
+Cuando me volteo por reflejo veo auna criatura lo más parecido alos monstruos que escuche que escribían los cazadores con lo que me encontré en la ciudad pero en que se parezca es  muy diferente su presencia y forma es más intimidante de como lo contaban en sus historias de viaje esta criatura mide 3.5 metros de altura tiene las estremidades algo largas y gordas
+Sus ojos están prendidos en fuego de manera literal  y muchos dientes en la boca en forma de sierra  esto no párese ser natural parece tranquilo ante mi presencia pero espetante amis movimientos me atrevo Adar un paso asia adelante y en ese momento la criatura desaparece sin darme tiempo arriasonar me enviste con un golpe rapido y fuerte lo suficiente como para romper unos centímetros del suelo pude esquivarlo por puro instinto cuando me pongo en posición de batalla aparece detrás de mi ni lo ví venir es como si se teletransportarse
+Y siguió con ataques más débiles pero más rápidos y impredecibles apenas puedo seguir el ritmo de los golpes 
+Solo puedo defenderme en esta situación 
+
+Pero cuando más tiemto pasa se me hace más fácil comprender los ataques de mi enemigo será porque son simples pero gracias a eso no pasaron muchos segundos cuando pude pegar mi primer golpe gracias aso me di cuenta que a golpes se me hacía imposible venser a esta criatura 
+
+Cuando la criatura veo que ya sus golpes no me alcanzan decidió dar paso atrás rápidamente y de repente la temperatura del ambiente y de el comienzan a subir agresiva mente párese cargar un ataque y en un total de 5 segundos cargo un impacto de fuego que logré esquivar pero todo lo que se interpuso en su camino fue completamente carsinado
+ 
+Párese que quiere volver a disparar ese ataque pero si me golpea estoy seguro que será mi fin entonces empiezo a correr a toda velocidad para intentar detener el ataque antes que lo dispare ten un total de 5 segundos 
+
+Cuando me acerco empieza Adar paso para atrás mientras intenta golpearme sin éxito alguno para intentar detener el ataque tiro un golpe ala mandíbula asia arriba provocando que el disparado esplotara en su interior 
+Apenas sobrivi está vez pero este lugar es demasiado peligroso y nose en que parte del mundo estoy 
+
+Pero los calaveras que ví siguen aquí agarro unas de las de los calaveres pensando que seguro murieron peleando contra esa cosa pero me disculpo con el fallecido por tomar su arma agarre una espada de un tamaño normal pero se siente ligera teniendo en cuenta su tamaño  
+
+Ya con un arma me siento más seguro 
+Continuo caminando hasta que veo al menos 5 de esas cosas pero ya se cómo combatir contra ellas y tengo un arma se me ase más razonable pediar en que sea una idea estúpida 
+
+Me impulso asia el campo de batalla enpullando la katana cuando atacó de sorpresa al primero me doy cuenta que pude cortarlo significa que estás tiene el filo para hacerle daño a estas criaturas 
+
+Mientras almiro el filo de la katana dos 
+De esas cosas me disparan logrando esquivar de pura suerte doy algunos tajos dividiendo exitosamente a unó 
+Pero to vía faltan 3 que rápidamente me apresuró a ir a atacar 
+
+Logrando vencer a uno pero me golpea otro haciendome retroceder bastante ellos aprovechan para dansarse al ataque  pero me llegó recomponer rapido para seguir la batalla 
+
+Mientras uno de las criaturas dispara
+Un ataque 
+</p>
+    </section>
+
+
+</div>
+
+<button id="siguienteBtn">➡️ Siguiente episodio</button>
+
+<!-- RESEÑA -->
+<div id="reseña">
+    <h3>📝 Reseña del capítulo</h3>
+    <textarea id="textoReseña"></textarea>
+
+    <div class="estrellas">
+        <span data-star="1">⭐</span>
+        <span data-star="2">⭐</span>
+        <span data-star="3">⭐</span>
+        <span data-star="4">⭐</span>
+        <span data-star="5">⭐</span>
+    </div>
+
+    <button id="guardarReseña">Guardar reseña</button>
+</div>
+
+<!-- COMENTARIOS -->
+<div id="comentarios">
+    <h3>💬 Comentarios</h3>
+    <div id="listaComentarios"></div>
+
+    <textarea id="nuevoComentario" placeholder="Escribe un comentario"></textarea>
+    <button id="publicarComentario">Publicar</button>
+</div>
+
+</main>
+
+<script src="script.js"></script>
+
+<script>
+if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("service-worker.js");
+}
+</script>
+
+</body>
+</html>

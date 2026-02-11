@@ -1,0 +1,76 @@
+body{
+    margin:0;
+    background:#111;
+    color:#fff;
+    font-family:Arial, sans-serif;
+    display:flex;
+    justify-content:center;
+}
+
+body.claro{
+    background:#f2f2f2;
+    color:#111;
+}
+
+main{
+    width:100%;
+    max-width:900px;
+    padding:16px;
+}
+
+header{
+    text-align:center;
+}
+
+select, button, textarea{
+    width:100%;
+    padding:12px;
+    border-radius:14px;
+    border:none;
+    font-size:16px;
+    margin-top:10px;
+}
+
+#novela, #reseña, #comentarios{
+    background:#222;
+    padding:20px;
+    border-radius:18px;
+    margin-top:16px;
+    font-size:18px;
+}
+
+body.claro #novela,
+body.claro #reseña,
+body.claro #comentarios{
+    background:#fff;
+}
+
+.capitulo{
+    display:none;
+}
+
+.estrellas span{
+    font-size:26px;
+    cursor:pointer;
+    opacity:0.4;
+}
+
+.estrellas span.activa{
+    opacity:1;
+}
+
+.comentario{
+    background:#333;
+    padding:10px;
+    border-radius:10px;
+    margin-top:8px;
+}
+
+body.claro .comentario{
+    background:#eee;
+}
+
+#temaBtn{
+    background:#00ffcc;
+    font-weight:bold;
+}
